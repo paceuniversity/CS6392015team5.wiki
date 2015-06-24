@@ -1,0 +1,18 @@
+# Welcome to the CS6392015team5 wiki!
+
+# Team 5 Group Members:
+Chen	Yi	yichenlivened	https://github.com/yichenlivened		
+Pathak	Ritesh	riteshpathak	https://github.com/riteshpathak	
+Patel	Hardik	hardikpatel21	https://github.com/hardikpatel21	
+Wang	Tianyu	tisage	        https://github.com/tisage
+
+# Timeline
+The timeline is the following:
+* Idea proposal & Research – 6/22 11:59 PM on the GitHub team wiki 
+* Pen-and-paper design – 6/26 on your team wiki
+* Prototype – 7/2 in GitHub
+* Presentation – Live presentations will take place on 7/2 in BlackBoard Collaborate starting at 6 pm
+* Documentation (wiki) & process – 7/2
+
+# Discussion board
+A discussion board was created for questions.
