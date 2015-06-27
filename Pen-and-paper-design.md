@@ -15,6 +15,6 @@ User could just click on the title of each article to enter the view article mod
 ![Sketch4_share](https://raw.githubusercontent.com/paceuniversity/CS6392015team5/master/Pen-and-paper%20design_RSS%20Reader/RSS%20Reader_4.jpg)
 Network is fast with social media. When an user find their favourite articles after reading, they could click share button. The prompt share menu will provide main sharing platform, such as twitter, email etc.
 
-Overall
+**Overall**
 ![Overall](https://raw.githubusercontent.com/paceuniversity/CS6392015team5/master/Pen-and-paper%20design_RSS%20Reader/overall.jpg)
 The connection among these four screen.
