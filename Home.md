@@ -14,8 +14,5 @@ The timeline is the following:
 * Presentation – Live presentations will take place on 7/2 in BlackBoard Collaborate starting at 6 pm
 * Documentation (wiki) & process – 7/2
 
-# Discussion board
-A discussion board was created for questions.
-
 # Proposal
 See Proposal page
