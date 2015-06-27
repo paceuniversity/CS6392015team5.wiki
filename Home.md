@@ -15,4 +15,4 @@ The timeline is the following:
 * Documentation (wiki) & process – 7/2
 
 # Proposal
-See Proposal page
+See [Proposal](https://github.com/paceuniversity/CS6392015team5/wiki/Proposal) page
