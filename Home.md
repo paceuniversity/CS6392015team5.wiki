@@ -1,10 +1,10 @@
 # Welcome to the CS6392015team5 wiki!
 
-# Team 5 Group Members:
-* Chen	Yi	yichenlivened		https://github.com/yichenlivened		
-* Pathak	Ritesh	riteshpathak	https://github.com/riteshpathak	
+# Team 5 Group Members:		
+* Pathak Ritesh	riteshpathak		https://github.com/riteshpathak	
 * Patel	Hardik	hardikpatel21		https://github.com/hardikpatel21	
 * Wang	Tianyu	tisage	        	https://github.com/tisage
+* Chen	Yi	yichenlivened		https://github.com/yichenlivened
 
 # Timeline
 The timeline is the following:
@@ -16,3 +16,6 @@ The timeline is the following:
 
 # Discussion board
 A discussion board was created for questions.
+
+# Proposal
+See Proposal page
