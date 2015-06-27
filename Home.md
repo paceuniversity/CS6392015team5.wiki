@@ -1,4 +1,4 @@
-# Welcome to the CS6392015team5 wiki!
+![this is the first image of our pen and paper](https://raw.githubusercontent.com/paceuniversity/CS6392015team5/8ba3f46d2dd07f8a29b9213b32c0b5ca892141ad/Pen-and-paper%20design_RSS%20Reader/RSS%20Reader_1.jpg)# Welcome to the CS6392015team5 wiki!
 
 # Team 5 Group Members:		
 * Pathak Ritesh	riteshpathak		https://github.com/riteshpathak	
