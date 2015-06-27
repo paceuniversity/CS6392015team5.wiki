@@ -6,8 +6,8 @@
 * Presentation – Live presentations will take place on 7/2 in BlackBoard Collaborate starting at 6 pm
 * Documentation (wiki) & process – 7/2
 
-# Team 5 Group Members:		
+# Team 5 Group Members:
+* Wang	Tianyu	tisage	        	https://github.com/tisage		
 * Pathak Ritesh	riteshpathak		https://github.com/riteshpathak	
 * Patel	Hardik	hardikpatel21		https://github.com/hardikpatel21	
-* Wang	Tianyu	tisage	        	https://github.com/tisage
 * Chen	Yi	yichenlivened		https://github.com/yichenlivened
