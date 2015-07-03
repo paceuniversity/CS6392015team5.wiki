@@ -12,7 +12,7 @@ There are many similar RSS applications right now, such as Feedly, Readability e
 Our goal is to provide an easy and fast way to read useful information through a mobile device with clear and nice view of layout on it. We believe through this project, we could have a deep understanding on the Android development and related technologies. We will use Android Studio to develop our project.
 
 # Proposed Technologies
-The RSS reader will run as an Android mobile phone application. We will practise technologies skills, such as ListView, ArrayAdapter, Parse XML in Android, HTTP Request and Show WebSite Content in WebView in Android. 
+The RSS reader will run as an Android mobile phone application. We will practise technologies skills, such as ListView, ArrayAdapter, Parse XML in Android (SAX API), HTTP Request and Show WebSite Content in WebView in Android. 
 
 # Out of Scope
 For the purposes of this project, our application will only fetch RSS feed for prototype. It will support full-text RSS feed converting feature in the future version.
